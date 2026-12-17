@@ -1,0 +1,48 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 28px;
+  border-radius: 999px;
+  border: 1.5px solid transparent;
+  font: 600 16px var(--font-body);
+  cursor: pointer;
+  text-align: center;
+  transition:
+    filter 0.2s,
+    background 0.2s,
+    color 0.2s;
+}
+
+.primary {
+  background: var(--gold);
+  color: var(--charcoal);
+  border: 1px solid var(--gold);
+}
+
+.primary:hover {
+  background: transparent;
+  color: var(--ivory);
+}
+
+.outline {
+  background: transparent;
+  color: var(--ivory);
+  border-color: var(--gold);
+}
+
+.outline:hover {
+  background: var(--gold);
+  color: var(--charcoal);
+}
+
+.sm {
+  min-height: 44px;
+  padding: 0 22px;
+}
+
+.block {
+  display: flex;
+  width: 100%;
+}

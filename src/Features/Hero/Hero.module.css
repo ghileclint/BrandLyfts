@@ -1,0 +1,163 @@
+.hero {
+  padding: 30px 0;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 64px;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 60px;
+}
+
+.text {
+  color: var(--muted);
+  font-size: 18px;
+  max-width: 520px;
+  margin-bottom: 20px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.visual {
+  background: var(--burgundy);
+  border-radius: 20px;
+  padding: 20px;
+  height: 380px;
+}
+
+.browser {
+  height: 100%;
+  background: var(--ivory);
+  border-radius: 12px;
+}
+.browser img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  border-radius: 12px;
+}
+
+.dots {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.dots span:nth-child(1) {
+  background: var(--gold);
+}
+
+.dots span:nth-child(2) {
+  background: var(--burgundy);
+}
+
+.dots span:nth-child(3) {
+  background: var(--charcoal);
+}
+
+.banner {
+  height: 120px;
+  background: var(--charcoal);
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.tiles div {
+  height: 70px;
+  border-radius: 8px;
+}
+
+.tiles div:nth-child(1) {
+  background: var(--burgundy);
+}
+
+.tiles div:nth-child(2) {
+  background: var(--gold);
+}
+
+.tiles div:nth-child(3) {
+  background: var(--charcoal);
+}
+
+@media (max-width: 960px) {
+  .title {
+    font-size: 48px;
+  }
+
+  .grid {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 760px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .eyebrow {
+    font-size: 12px;
+  }
+
+  .title {
+    font-size: 40px;
+  }
+
+  .text {
+    font-size: 16px;
+    margin: 16px 0 24px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .actions > * {
+    width: 100%;
+  }
+
+  .visual {
+    height: auto;
+    padding: 18px;
+    border-radius: 18px;
+  }
+
+  .browser {
+    padding: 14px;
+  }
+
+  .banner {
+    height: 90px;
+  }
+
+  .tiles div {
+    height: 50px;
+  }
+}

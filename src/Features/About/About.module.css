@@ -1,0 +1,60 @@
+.about {
+  background: var(--burgundy);
+  padding: 30px 0;
+}
+
+.eyebrow {
+  text-align: center;
+  color: var(--gold);
+  font-size: clamp(1.2rem, 5vw, 2.2rem);
+  font-weight: bold;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-size: 42px;
+}
+
+.text {
+  font-size: 18px;
+  margin-bottom: 28px;
+  text-align: justify;
+}
+
+.points {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.pointTitle {
+  font-size: 20px;
+  color: var(--gold);
+}
+
+.pointText {
+  font-size: 15px;
+}
+
+@media (max-width: 960px) {
+  .points {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .title {
+    font-size: 30px;
+  }
+
+  .text {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+
+  .pointTitle {
+    font-size: 19px;
+  }
+}

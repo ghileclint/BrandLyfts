@@ -1,0 +1,203 @@
+.services {
+  background: var(--charcoal-soft);
+  padding: 30px 0;
+}
+.eyebrow {
+  text-align: center;
+  color: var(--gold);
+  font-size: clamp(1.5rem, 5vw, 2.2rem);
+  text-transform: uppercase;
+}
+.title {
+  text-align: center;
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+}
+.text {
+  text-align: center;
+  color: var(--muted);
+}
+.divider {
+  margin: 20px 0;
+  height: 2px;
+  width: auto;
+  background-color: var(--muted);
+}
+.group {
+  margin: 10px 0;
+}
+.groupTitle {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  color: var(--gold);
+}
+
+.groupText {
+  color: var(--muted);
+  font-size: clamp(0.8rem, 3vw, 1.2rem);
+  line-height: 20px;
+}
+
+.packages {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  max-width: 920px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background: var(--charcoal);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 28px;
+}
+
+.featured {
+  background: var(--burgundy);
+  border: 1.5px solid var(--gold);
+}
+
+.tag {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.badge {
+  align-self: flex-start;
+  background: var(--gold);
+  color: var(--charcoal);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.name {
+  font-size: 26px;
+}
+
+.price {
+  font-size: 34px;
+  font-weight: 600;
+}
+
+.covered {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 15px;
+}
+
+.list li {
+  position: relative;
+  padding-left: 28px;
+}
+
+.list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 14px;
+  height: 8px;
+  border-left: 2px solid var(--gold);
+  border-bottom: 2px solid var(--gold);
+  transform: rotate(-45deg);
+}
+
+.cta {
+  margin-top: auto;
+}
+
+.addons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 56px;
+}
+
+.addon {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.addonName {
+  font-family: var(--font-body);
+  font-size: clamp(1rem, 3vw, 1.2rem);
+  font-weight: 600;
+}
+
+.addonText {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 2px;
+}
+
+.addonPrice {
+  color: var(--gold);
+  font-size: 18px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.addonsCta {
+  margin-top: 28px;
+}
+
+@media (max-width: 960px) {
+  .text {
+    font-size: 14px;
+  }
+  .packages {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+  }
+
+  .addons {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .group {
+    margin-bottom: 40px;
+  }
+
+  .packages {
+    gap: 16px;
+  }
+
+  .card {
+    padding: 22px;
+  }
+
+  .name {
+    font-size: 24px;
+  }
+
+  .price {
+    font-size: 30px;
+  }
+
+  .addonsCta {
+    display: flex;
+    width: 100%;
+  }
+}
