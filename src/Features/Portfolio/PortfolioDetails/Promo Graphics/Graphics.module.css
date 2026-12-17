@@ -1,0 +1,38 @@
+.graphics {
+  border: 1px solid #fff;
+  padding: 20px;
+}
+.title {
+  text-align: center;
+  font-size: 25px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.graphicsContainer {
+  padding: auto;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.graphic {
+  width: 250px;
+  height: 300px;
+  background: var(--charcoal-soft);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+}
+.graphic img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  border-radius: 14px;
+}
+@media (max-width: 800px) {
+  .graphicsContainer {
+    justify-content: center;
+  }
+}

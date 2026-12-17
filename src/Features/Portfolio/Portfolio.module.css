@@ -1,0 +1,155 @@
+.portfolio {
+  padding: 30px 20px;
+}
+.eyebrow {
+  text-align: center;
+  font-size: clamp(1.5rem, 5vw, 2.2rem);
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.title {
+  text-align: center;
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+  margin-bottom: 20px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(250px, 1fr));
+  gap: 24px;
+}
+.card {
+  background: var(--charcoal-soft);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 10px;
+  height: 300px;
+}
+.image,
+.video,
+.placeholder {
+  width: 100%;
+  height: 180px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+
+.image,
+.video {
+  object-fit: fill;
+}
+
+.placeholder {
+  position: relative;
+  overflow: hidden;
+  background: var(--burgundy);
+}
+
+.placeholder span {
+  position: absolute;
+  display: block;
+}
+
+/* Decorative placeholders: one per portfolio variant */
+.website span {
+  left: 16px;
+  top: 16px;
+  right: 16px;
+  height: 12px;
+  background: var(--ivory);
+  border-radius: 4px;
+  box-shadow: 0 28px 0 0 transparent;
+}
+
+.website::after {
+  content: "";
+  position: absolute;
+  left: 16px;
+  top: 44px;
+  width: 60%;
+  height: 60px;
+  background: var(--gold);
+  border-radius: 6px;
+}
+
+.personal span {
+  left: 34%;
+  top: 18px;
+  width: 32%;
+  height: 134px;
+  background: var(--ivory);
+  border-radius: 10px;
+}
+
+.personal::after {
+  content: "";
+  position: absolute;
+  left: 38%;
+  top: 30px;
+  width: 24%;
+  height: 50px;
+  background: var(--gold);
+  border-radius: 6px;
+}
+
+.graphics span {
+  left: 22%;
+  top: 14px;
+  width: 56%;
+  height: 142px;
+  border: 3px solid var(--gold);
+}
+
+.video {
+  background: var(--charcoal);
+  border: 1px solid var(--burgundy);
+}
+
+.video span {
+  left: 50%;
+  top: 50%;
+  width: 56px;
+  height: 56px;
+  margin: -28px 0 0 -28px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+.cardTitle {
+  font-size: 20px;
+}
+
+.caption {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+@media (max-width: 960px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .portfolio {
+    padding: 20px;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  .image,
+  .placeholder {
+    height: 180px;
+    margin-bottom: 12px;
+  }
+
+  .cardTitle {
+    font-size: 19px;
+  }
+}
