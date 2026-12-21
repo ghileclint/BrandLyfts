@@ -43,7 +43,7 @@ export default function EcommerceWebsite() {
 
             <a
               className={styles.linkBtn}
-              href={"https://blends-website-mu.vercel.app/"}
+              href={"https://shopverse-xi-neon.vercel.app/"}
               target="_blank"
             >
               Visit Live Website
